@@ -1,0 +1,7 @@
+C:\Users\cecer\source\repos\consoleVendas\consoleVendas\bin\Debug\consoleVendas.exe.config
+C:\Users\cecer\source\repos\consoleVendas\consoleVendas\bin\Debug\consoleVendas.exe
+C:\Users\cecer\source\repos\consoleVendas\consoleVendas\bin\Debug\consoleVendas.pdb
+C:\Users\cecer\source\repos\consoleVendas\consoleVendas\obj\Debug\consoleVendas.csproj.AssemblyReference.cache
+C:\Users\cecer\source\repos\consoleVendas\consoleVendas\obj\Debug\consoleVendas.csproj.CoreCompileInputs.cache
+C:\Users\cecer\source\repos\consoleVendas\consoleVendas\obj\Debug\consoleVendas.exe
+C:\Users\cecer\source\repos\consoleVendas\consoleVendas\obj\Debug\consoleVendas.pdb
